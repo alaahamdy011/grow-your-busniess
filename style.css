@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.d-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    background-color: rgb(1, 1, 24); 
+    padding: 20% 0; 
+}
+.container{
+    border: solid 1px ;
+    background-color: rgb(53, 31, 73);
+    border-radius: 5px;
+    width: 80%;
+    height: 50%;
+    margin: auto;
+    
+
+    
+}
+.text_box{
+    width: 48%;
+    padding: 40px;
+    color: rgb(206, 227, 245);
+}
+.text_box p{
+    padding:  20px 0 ;
+}
+.ratting{
+    padding: 10px 0;
+}
+.numbers{
+    justify-content: space-around;
+}
+.disc{
+    justify-content: space-around;
+}
+img{
+    width: 48%;
+    height: 38%;
+}
